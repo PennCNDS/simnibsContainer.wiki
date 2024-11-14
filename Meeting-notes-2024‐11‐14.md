@@ -36,30 +36,21 @@ SimNIBS 4 (all Python) for TMS
 
 
 
-## TMS charm gear (SimNIBS 4)
+## TMS gear (SimNIBS 4)
 
-Outputs:
+Called twice
 
-* gear mesh
+Inputs for first call: T1w, T2w, config options
 
-* transforms? Other stuff to save as zip
+Outputs: gear mesh, transforms? Other stuff to save as zip
 
-
-## TMS Solver gear (SimNIBS 4)
-
-Inputs: Mesh (from charm gear)
-
-Needs separate inputs as well as charm output.
+Second call: Mesh, other config options, other parameters
 
 
 
 ## ECT gear (SimNIBS 3.2.6)
 
-* T1w
-
-* T2w
-
-* CHARM args
+Inputs: T1w, T2w, config file
 
 Can do charm and solver step in one gear. Segmentation done internally via SPM
 
@@ -68,6 +59,8 @@ Can possibly use Matlab runtime - avoids needing full Matlab + license
 Zhi will check if Matlab runtime can be used for 
 
 
-Use SimNIBS example data - T1w + T2w for Flywheel
+## Example data for flywheel
+
+Use SimNIBS example data - T1w + T2w
 
 

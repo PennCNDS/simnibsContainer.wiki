@@ -1,6 +1,8 @@
 # Prerequisites
 
-FreeSurfer recon-all
+T1w, T2w NIFTI images - already produced on Flywheel after upload.
+
+Optional: FreeSurfer recon-all
 
 
 ## First Gear Inputs
@@ -14,23 +16,14 @@ FreeSurfer recon-all
 * CHARM args
 
 
-## SimNIBS 3.2.6
-
-- Uses CAT12 (Matlab) - requires Flywheel to design containers as well as gear
-
-Better segmentation for ECT
-
-
-
 ## SimNIBS compatibility
 
-Not backwards compatible, need to use either 3 or 4. 
-
+Not backwards compatible, need to use either 3 or 4. Cannot mix workflows.
 
 
 ## Separate ECT and TMS gears
 
-SimNIBS 3.2.6 for ECT
+SimNIBS 3.2.6 for ECT. Uses CAT12 (Matlab) - requires Flywheel to design containers as well as gear
 
 SimNIBS 4 (all Python) for TMS
 
